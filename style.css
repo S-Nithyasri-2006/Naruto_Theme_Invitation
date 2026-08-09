@@ -1,0 +1,151 @@
+/* =========================================
+Naruto's Grand Ninja Festival — Stylesheet
+========================================= */
+
+:root {
+    --leaf-orange: #ff7a00;
+    --leaf-red: #c0392b;
+    --konoha-dark: #1b1b1f;
+    --konoha-cream: #fff8ee;
+    --konoha-gray: #444;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--konoha-cream);
+    color: var(--konoha-dark);
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, var(--leaf-orange), var(--leaf-red));
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 12px;
+    margin: 0;
+    background: var(--konoha-dark);
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--leaf-orange);
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section, aside {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: var(--leaf-red);
+    border-bottom: 3px solid var(--leaf-orange);
+    padding-bottom: 6px;
+}
+
+button {
+    background: var(--leaf-orange);
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    margin: 8px 8px 0 0;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: var(--leaf-red);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px 10px;
+    text-align: left;
+}
+
+th {
+    background: var(--leaf-orange);
+    color: #fff;
+}
+
+figure {
+    display: inline-block;
+    text-align: center;
+    margin: 10px;
+}
+
+figure img {
+    border-radius: 8px;
+    border: 3px solid var(--leaf-orange);
+}
+
+aside {
+    background: #fff2e0;
+    border-left: 5px solid var(--leaf-orange);
+    padding: 15px;
+    border-radius: 6px;
+}
+
+mark {
+    background: var(--leaf-orange);
+    color: #fff;
+    padding: 2px 6px;
+}
+
+form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+input, select, textarea {
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+    max-width: 400px;
+}
+
+footer {
+    background: var(--konoha-dark);
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
